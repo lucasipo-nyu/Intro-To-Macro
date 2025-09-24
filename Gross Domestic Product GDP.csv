@@ -1,0 +1,59 @@
+﻿,Gross Domestic Product (GDP)
+Region,Romania
+Subnational,
+Frequency,"Annual, ending ""Dec"" of each year"
+Unit,RON mn
+Source,National Institute of Statistics
+Status,Active
+Series ID,357778057
+SR Code,SR7478320
+Trade Code,
+Mnemonic,RO.GDP.NM.RON-MN-Q
+Function Description,AGGREGATE(Yearly; December; Sum; No)
+First Obs. Date,1995
+Last Obs. Date,2024
+Last Update Time,05/09/2025
+Series Remarks,
+Suggestions,
+Mean,581928.7
+Variance,235717748301.13312
+Standard Deviation,485507.72218486195
+Skewness,0.7968406487983207
+Kurtosis,0.014335424000769148
+Coefficient Variation,0.8343079181089745
+Min,7610.6
+Max,1760118.4
+Median,530919.6000000001
+Sum,
+Subtract,
+No. of Obs,30
+1995,7610.6
+1996,11387.7
+1997,25500.1
+1998,37007.7
+1999,55126.4
+2000,80873.1
+2001,117391.4
+2002,152271.5
+2003,191917.6
+2004,244688.3
+2005,286861.9
+2006,342762.6
+2007,425691.1
+2008,539831.4
+2009,530919.6
+2010,540447.5
+2011,587235
+2012,621214.7
+2013,631634
+2014,668905
+2015,712548.6
+2016,752129.1
+2017,851620.6
+2018,959660.3
+2019,1066588.6
+2020,1069629.4
+2021,1192284.8
+2022,1389450
+2023,1604554
+2024,1760118.4
